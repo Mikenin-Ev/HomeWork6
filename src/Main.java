@@ -67,6 +67,7 @@ public class Main {
         for (int i = 1; i <= 10; i++) {
             numbersProduct = i * growth;
             System.out.println("2 * " + i + " = " + numbersProduct);
+
         }
     }
 }
